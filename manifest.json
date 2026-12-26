@@ -1,7 +1,7 @@
 {
-  "name": "G&H Constructores - Gestión de Obra",
-  "short_name": "G&H Constructores",
-  "description": "Sistema de gestión de obra para G&H Constructores - Gestión de múltiples proyectos",
+  "name": "ConTech Mobile - Gestión de Obra",
+  "short_name": "ConTech Mobile",
+  "description": "Sistema de gestión de obra — ConTech Mobile (Miguel Lucero / METGO3D SpA)",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#ffffff",
@@ -40,4 +40,3 @@
     }
   ]
 }
-

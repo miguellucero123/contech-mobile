@@ -43,14 +43,14 @@ logger = logging.getLogger(__name__)
 
 # --- CONFIGURACIÓN DE LA PÁGINA (MOBILE FRIENDLY) ---
 st.set_page_config(
-    page_title="G&H Constructores - Gestión de Obra",
+    page_title="ConTech Mobile - Gestión de Obra",
     page_icon="🏗️",
     layout="wide", # En celular se colapsa automáticamente a una columna
     initial_sidebar_state="auto", # En celular arranca cerrado
     menu_items={
         'Get Help': None,
         'Report a bug': None,
-        'About': "G&H Constructores - Sistema de Gestión de Obra v2.0"
+        'About': "ConTech Mobile — Sistema de Gestión de Obra v2.0 (Miguel Lucero / METGO3D SpA)"
     }
 )
 
@@ -102,7 +102,7 @@ st.markdown("""
        VARIABLES CSS - SISTEMA DE TEMAS ESCALONADO
        ============================================ */
     :root {
-        /* Tema Principal - Azul Profesional G&H Constructores */
+        /* Tema principal — azul profesional ConTech Mobile */
         --primary-color: #1e40af;
         --primary-dark: #1e3a8a;
         --primary-light: #3b82f6;
@@ -1942,9 +1942,9 @@ def login():
         try:
             logo_html = f"""
             <div style='text-align: center; padding: 2rem 0; background: linear-gradient(135deg, #f8fafc 0%, #ffffff 100%); border-radius: 16px; margin-bottom: 2rem;'>
-                <img src="data:image/jpeg;base64,{logo_base64}" alt="G&H Constructores" style="max-height: 100px; width: auto; margin-bottom: 1rem; object-fit: contain;" onerror="this.style.display='none';" />
+                <img src="data:image/jpeg;base64,{logo_base64}" alt="ConTech Mobile" style="max-height: 100px; width: auto; margin-bottom: 1rem; object-fit: contain;" onerror="this.style.display='none';" />
                 <div style='font-size: 2rem; font-weight: 700; color: #1e40af; letter-spacing: 0.1em; margin-top: 0.5rem;'>
-                    G&H CONSTRUCTORES
+                    CONTECH MOBILE
                 </div>
                 <div style='font-size: 1rem; color: #64748b; margin-top: 0.5rem;'>
                     Sistema de Gestión de Obra
@@ -1959,7 +1959,7 @@ def login():
         logo_html = """
         <div style='text-align: center; padding: 2rem 0; background: linear-gradient(135deg, #f8fafc 0%, #ffffff 100%); border-radius: 16px; margin-bottom: 2rem;'>
             <div style='font-size: 2.5rem; font-weight: 700; color: #1e40af; letter-spacing: 0.1em;'>
-                G&H CONSTRUCTORES
+                CONTECH MOBILE
             </div>
             <div style='font-size: 1.1rem; color: #64748b; margin-top: 0.5rem;'>
                 Sistema de Gestión de Obra
@@ -4014,7 +4014,7 @@ def view_chat():
     if not st.session_state.messages:
         welcome_message = {
             "role": "assistant",
-            "content": f"¡Hola {user_name}! 👋 Soy tu asistente virtual de G&H Constructores. Puedo ayudarte con:\n\n- 📊 Información del proyecto\n- 💰 Consultas de presupuesto\n- 👥 Gestión de personal\n- 📄 Documentos y planos\n- ✅ Inspecciones de calidad\n- ⚠️ Reportes de incidentes\n\n¿En qué puedo ayudarte hoy?"
+            "content": f"¡Hola {user_name}! 👋 Soy el asistente virtual de ConTech Mobile. Puedo ayudarte con:\n\n- 📊 Información del proyecto\n- 💰 Consultas de presupuesto\n- 👥 Gestión de personal\n- 📄 Documentos y planos\n- ✅ Inspecciones de calidad\n- ⚠️ Reportes de incidentes\n\n¿En qué puedo ayudarte hoy?"
         }
         st.session_state.messages = [welcome_message]
     
@@ -4101,7 +4101,7 @@ else:
                 try:
                     st.markdown(f"""
                     <div style='text-align: center; padding: 1rem 0;'>
-                        <img src="data:image/jpeg;base64,{logo_base64}" alt="G&H Constructores" style="max-height: 60px; width: auto; object-fit: contain;" onerror="this.style.display='none';" />
+                        <img src="data:image/jpeg;base64,{logo_base64}" alt="ConTech Mobile" style="max-height: 60px; width: auto; object-fit: contain;" onerror="this.style.display='none';" />
                     </div>
                     """, unsafe_allow_html=True)
                 except Exception as e:
