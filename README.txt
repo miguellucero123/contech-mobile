@@ -1,5 +1,7 @@
 ConTech Mobile - Plataforma de Gestión de Obra
 
+Desarrollo de Miguel Lucero / METGO3D SpA.
+
 ConTech Mobile es una aplicación web progresiva (PWA) desarrollada en Python con Streamlit, diseñada para digitalizar la gestión de obras de construcción. Permite conectar a la Oficina Técnica, el Terreno y al Cliente en una única interfaz accesible desde cualquier dispositivo móvil o computadora.
 
 🚀 Características Principales
@@ -34,7 +36,7 @@ Sigue estos pasos para ejecutar el proyecto en tu computadora:
 
 Clonar el repositorio:
 
-git clone [https://github.com/TU_USUARIO/contech-mobile.git](https://github.com/TU_USUARIO/contech-mobile.git)
+git clone https://github.com/miguellucero123/contech-mobile.git
 cd contech-mobile
 
 

@@ -6,6 +6,7 @@ __pycache__/
 .Python
 env/
 venv/
+.venv/
 ENV/
 build/
 develop-eggs/
@@ -23,9 +24,17 @@ wheels/
 .installed.cfg
 *.egg
 
+# Jupyter
+.ipynb_checkpoints/
+
 # Streamlit
 .streamlit/secrets.toml
 .streamlit/secrets/
+
+# Entorno
+.env
+.env.*
+!.env.example
 
 # Datos locales
 data/
@@ -57,4 +66,3 @@ service-account*.json
 # Archivos temporales
 *.tmp
 *.bak
-
